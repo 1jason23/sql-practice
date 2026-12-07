@@ -1,0 +1,5 @@
+SELECT *
+FROM sales
+WHERE amount > 100
+ORDER BY amount DESC
+LIMIT 10;
